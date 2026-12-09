@@ -1,0 +1,14 @@
+{
+ "door_open": {
+  "sounds": [
+   "hiddendoors:hiddenopen"
+  ],
+  "subtitle": "subtitles.hiddendoors.door_open"
+ },
+ "door_close": {
+  "sounds": [
+   "hiddendoors:hiddenclose"
+  ],
+  "subtitle": "subtitles.hiddendoors.door_close"
+ }
+}
